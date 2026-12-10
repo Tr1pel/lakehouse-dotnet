@@ -1,0 +1,141 @@
+[
+  {
+    "stack_size": 2,
+    "stack": [
+      ".net",
+      "agile"
+    ],
+    "vacancies": 82,
+    "salary_count": 29,
+    "gross_median": 125000.0,
+    "net_median": 100000.0,
+    "old_median": null,
+    "new_median": 100000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "angular"
+    ],
+    "vacancies": 42,
+    "salary_count": 15,
+    "gross_median": 130000.0,
+    "net_median": 104000.0,
+    "old_median": null,
+    "new_median": 104000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "asp.net"
+    ],
+    "vacancies": 29,
+    "salary_count": 10,
+    "gross_median": 135100.0,
+    "net_median": 108080.0,
+    "old_median": null,
+    "new_median": 108080.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "c#"
+    ],
+    "vacancies": 67,
+    "salary_count": 27,
+    "gross_median": 125000.0,
+    "net_median": 100000.0,
+    "old_median": null,
+    "new_median": 100000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "javascript"
+    ],
+    "vacancies": 35,
+    "salary_count": 14,
+    "gross_median": 127500.0,
+    "net_median": 102000.0,
+    "old_median": null,
+    "new_median": 102000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "mvc"
+    ],
+    "vacancies": 27,
+    "salary_count": 13,
+    "gross_median": 125000.0,
+    "net_median": 100000.0,
+    "old_median": null,
+    "new_median": 100000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "rest"
+    ],
+    "vacancies": 30,
+    "salary_count": 11,
+    "gross_median": 135000.0,
+    "net_median": 108000.0,
+    "old_median": null,
+    "new_median": 108000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "scrum"
+    ],
+    "vacancies": 29,
+    "salary_count": 11,
+    "gross_median": 135000.0,
+    "net_median": 108000.0,
+    "old_median": null,
+    "new_median": 108000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "sql"
+    ],
+    "vacancies": 39,
+    "salary_count": 12,
+    "gross_median": 123750.0,
+    "net_median": 99000.0,
+    "old_median": null,
+    "new_median": 99000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "sql server"
+    ],
+    "vacancies": 45,
+    "salary_count": 16,
+    "gross_median": 121250.0,
+    "net_median": 97000.0,
+    "old_median": null,
+    "new_median": 97000.0
+  }
+]

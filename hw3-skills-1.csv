@@ -1,0 +1,62 @@
+skill_1,vacancies
+.net,211
+c#,153
+sql,112
+azure,89
+sql server,89
+agile,83
+angular,81
+javascript,74
+rest,64
+mvc,59
+asp.net,56
+html,52
+git,48
+css,46
+react,43
+ci/cd,41
+jquery,36
+scrum,35
+azure devops,34
+aws,31
+entity framework,30
+web api,30
+microservices,28
+unit testing,25
+docker,22
+java,20
+kubernetes,20
+python,18
+typescript,17
+json,16
+vue,16
+wcf,15
+blazor,14
+xml,12
+nosql,11
+oracle database,11
+linux,10
+node.js,10
+terraform,10
+jenkins,9
+postgresql,9
+powershell,9
+c++,8
+soap,8
+kafka,7
+gcp,6
+linq,6
+mongodb,6
+redis,5
+wpf,5
+github actions,4
+nunit,4
+selenium,4
+winforms,4
+xunit,4
+grpc,3
+graphql,2
+mysql,2
+maui,1
+rabbitmq,1
+xamarin,1

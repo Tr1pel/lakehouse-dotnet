@@ -1,0 +1,21 @@
+26/12/10 13:58:28 WARN Utils: Your hostname, k8s-homework resolves to a loopback address: 127.0.1.1; using 10.0.2.15 instead (on interface enp0s2)
+26/12/10 13:58:28 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/10 13:58:39 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+VERSIONS spark=3.5.7 pyiceberg=0.10.0
+ICEBERG bronze existing_rows=25286 snapshot=2635034196562192810
+26/12/10 13:58:42 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+SPARK SQL bronze rows= 25286
+[Stage 3:>                                                          (0 + 1) / 1]                                                                                QUALITY {"mandatory_fields": 0, "duplicate_ids": 0, "invalid_date": 0, "skills_set": 0, "net_bounds": 0, "salary_consistency": 0}
+ICEBERG silver existing_rows=220 snapshot=9025890598350952198
+SPARK SQL silver Row(jobs=220, paid=55)
+[Stage 38:======================================>                   (2 + 1) / 3]                                                                                MATCH HW3 k=1 all_rows=61 top10=10/10
+MATCH HW3 k=2 all_rows=1178 top10=10/10
+MATCH HW3 k=3 all_rows=10058 top10=10/10
+MATCH HW3 gross medians all_salaried_stacks=5742
+SNAPSHOTS [{'committed_at': datetime.datetime(2026, 12, 10, 13, 55, 58, 846000), 'snapshot_id': 3595328191891450997, 'parent_id': None, 'operation': 'append', 'manifest_list': 'file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-3595328191891450997-0-6b0ca12b-82f4-4ad4-9eb0-f95ac3c469de.avro', 'summary': [('added-files-size', '42576'), ('added-data-files', '1'), ('added-records', '11297'), ('total-data-files', '1'), ('total-delete-files', '0'), ('total-records', '11297'), ('total-files-size', '42576'), ('total-position-deletes', '0'), ('total-equality-deletes', '0')]}, {'committed_at': datetime.datetime(2026, 12, 10, 13, 55, 58, 913000), 'snapshot_id': 5892337062127846955, 'parent_id': 3595328191891450997, 'operation': 'delete', 'manifest_list': 'file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-5892337062127846955-0-c67d1ada-3aa3-4fd6-a720-0bd91e7a5960.avro', 'summary': [('removed-files-size', '42576'), ('deleted-data-files', '1'), ('deleted-records', '11297'), ('total-data-files', '0'), ('total-delete-files', '0'), ('total-records', '0'), ('total-files-size', '0'), ('total-position-deletes', '0'), ('total-equality-deletes', '0')]}, {'committed_at': datetime.datetime(2026, 12, 10, 13, 55, 58, 927000), 'snapshot_id': 78101391760232272, 'parent_id': 5892337062127846955, 'operation': 'append', 'manifest_list': 'file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-78101391760232272-0-8f622d8e-d05d-4bb4-bc21-42a22a20536e.avro', 'summary': [('added-files-size', '42973'), ('added-data-files', '1'), ('added-records', '11297'), ('total-data-files', '1'), ('total-delete-files', '0'), ('total-records', '11297'), ('total-files-size', '42973'), ('total-position-deletes', '0'), ('total-equality-deletes', '0')]}]
+REFS [{'name': 'main', 'type': 'BRANCH', 'snapshot_id': 78101391760232272, 'max_reference_age_in_ms': None, 'min_snapshots_to_keep': None, 'max_snapshot_age_in_ms': None}, {'name': 'hw3', 'type': 'TAG', 'snapshot_id': 3595328191891450997, 'max_reference_age_in_ms': None, 'min_snapshots_to_keep': None, 'max_snapshot_age_in_ms': None}]
+SPARK SQL gold_hw3 Row(rows=11297, visible=3)
+SPARK SQL gold_current Row(rows=11297, visible=107)
+SUMMARY {"bronze_rows": 25286, "silver_rows": 220, "paid": 55, "gold_rows": 11297, "hw3_tag_snapshot": 3595328191891450997, "current_snapshot": 78101391760232272, "median30_nonnull": 3, "median10_nonnull": 107, "newly_visible_medians": 104, "gross_median_checks": 5742, "months": [{"month": "2024-04", "count": 218}, {"month": "2024-03", "count": 2}]}

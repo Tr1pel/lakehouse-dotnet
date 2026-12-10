@@ -1,0 +1,102 @@
+[
+  {
+    "stack_size": 1,
+    "stack": [
+      ".net"
+    ],
+    "vacancies": 211,
+    "salary_count": 51,
+    "gross_median": 124800.0,
+    "net_median": 99840.0
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "c#"
+    ],
+    "vacancies": 153,
+    "salary_count": 40,
+    "gross_median": 122500.0,
+    "net_median": 98000.0
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "sql"
+    ],
+    "vacancies": 112,
+    "salary_count": 23,
+    "gross_median": 122500.0,
+    "net_median": 98000.0
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "azure"
+    ],
+    "vacancies": 89,
+    "salary_count": 15,
+    "gross_median": 122500.0,
+    "net_median": 98000.0
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "sql server"
+    ],
+    "vacancies": 89,
+    "salary_count": 25,
+    "gross_median": 114608.0,
+    "net_median": 91686.4
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "agile"
+    ],
+    "vacancies": 83,
+    "salary_count": 29,
+    "gross_median": 125000.0,
+    "net_median": 100000.0
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "angular"
+    ],
+    "vacancies": 81,
+    "salary_count": 21,
+    "gross_median": 127500.0,
+    "net_median": 102000.0
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "javascript"
+    ],
+    "vacancies": 74,
+    "salary_count": 22,
+    "gross_median": 124900.0,
+    "net_median": 99920.0
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "rest"
+    ],
+    "vacancies": 64,
+    "salary_count": 15,
+    "gross_median": 135000.0,
+    "net_median": 108000.0
+  },
+  {
+    "stack_size": 1,
+    "stack": [
+      "mvc"
+    ],
+    "vacancies": 59,
+    "salary_count": 16,
+    "gross_median": 123750.0,
+    "net_median": 99000.0
+  }
+]

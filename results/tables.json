@@ -1,0 +1,5 @@
+{
+  "bronze": "file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/bronze/metadata/00001-ecbacb08-22ad-4752-b43a-a335857a90f5.metadata.json",
+  "silver": "file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/silver/metadata/00002-f24671f2-cc2d-40ba-ae2e-046fd8842112.metadata.json",
+  "gold": "file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/00003-2b8bdc01-1ba0-4bdf-9902-ddd94d2fd11a.metadata.json"
+}

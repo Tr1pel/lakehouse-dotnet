@@ -1,0 +1,22 @@
+{
+  "bronze_rows": 25286,
+  "silver_rows": 220,
+  "paid": 55,
+  "gold_rows": 11297,
+  "hw3_tag_snapshot": 3595328191891450997,
+  "current_snapshot": 78101391760232272,
+  "median30_nonnull": 3,
+  "median10_nonnull": 107,
+  "newly_visible_medians": 104,
+  "gross_median_checks": 5742,
+  "months": [
+    {
+      "month": "2024-04",
+      "count": 218
+    },
+    {
+      "month": "2024-03",
+      "count": 2
+    }
+  ]
+}

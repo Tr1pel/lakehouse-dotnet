@@ -1,0 +1,40 @@
+bronze rows= 25286 partition_spec= []
+silver rows= 220 partition_spec= [
+  1000: published_month: month(4)
+]
+gold rows= 11297 partition_spec= []
+pyarrow.Table
+committed_at: timestamp[ms] not null
+snapshot_id: int64 not null
+parent_id: int64
+operation: string
+manifest_list: string not null
+summary: map<string, string>
+  child 0, entries: struct<key: string not null, value: string> not null
+      child 0, key: string not null
+      child 1, value: string
+----
+committed_at: [[2026-12-10 13:55:58.846,2026-12-10 13:55:58.913,2026-12-10 13:55:58.927]]
+snapshot_id: [[3595328191891450997,5892337062127846955,78101391760232272]]
+parent_id: [[null,3595328191891450997,5892337062127846955]]
+operation: [["append","delete","append"]]
+manifest_list: [["file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-3595328191891450 (... 47 chars omitted)","file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-5892337062127846 (... 47 chars omitted)","file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-7810139176023227 (... 45 chars omitted)"]]
+summary: [[keys:["added-files-size","added-data-files","added-records","total-data-files","total-delete-files","total-records","total-files-size","total-position-deletes","total-equality-deletes"]values:["42576","1","11297","1","0","11297","42576","0","0"],keys:["removed-files-size","deleted-data-files","deleted-records","total-data-files","total-delete-files","total-records","total-files-size","total-position-deletes","total-equality-deletes"]values:["42576","1","11297","0","0","0","0","0","0"],keys:["added-files-size","added-data-files","added-records","total-data-files","total-delete-files","total-records","total-files-size","total-position-deletes","total-equality-deletes"]values:["42973","1","11297","1","0","11297","42973","0","0"]]]
+pyarrow.Table
+name: string not null
+type: dictionary<values=string, indices=int32, ordered=0> not null
+snapshot_id: int64 not null
+max_reference_age_in_ms: int64
+min_snapshots_to_keep: int32
+max_snapshot_age_in_ms: int64
+----
+name: [["main","hw3"]]
+type: [  -- dictionary:
+["BRANCH","TAG"]  -- indices:
+[0,1]]
+snapshot_id: [[78101391760232272,3595328191891450997]]
+max_reference_age_in_ms: [[null,null]]
+min_snapshots_to_keep: [[null,null]]
+max_snapshot_age_in_ms: [[null,null]]
+hw3 rows= 11297 medians= 3
+current rows= 11297 medians= 107

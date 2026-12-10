@@ -1,0 +1,122 @@
+[
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "c#",
+      "sql"
+    ],
+    "vacancies": 84,
+    "salary_count": 16,
+    "gross_median": 122500.0,
+    "net_median": 98000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "agile",
+      "c#"
+    ],
+    "vacancies": 67,
+    "salary_count": 27,
+    "gross_median": 125000.0,
+    "net_median": 100000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "c#",
+      "sql server"
+    ],
+    "vacancies": 65,
+    "salary_count": 19,
+    "gross_median": 115000.0,
+    "net_median": 92000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "azure",
+      "c#"
+    ],
+    "vacancies": 60,
+    "salary_count": 9,
+    "gross_median": 115000.0,
+    "net_median": 92000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "angular",
+      "c#"
+    ],
+    "vacancies": 54,
+    "salary_count": 16,
+    "gross_median": 131250.0,
+    "net_median": 105000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "c#",
+      "javascript"
+    ],
+    "vacancies": 54,
+    "salary_count": 14,
+    "gross_median": 124900.0,
+    "net_median": 99920.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "c#",
+      "rest"
+    ],
+    "vacancies": 49,
+    "salary_count": 11,
+    "gross_median": 135200.0,
+    "net_median": 108160.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "angular",
+      "sql"
+    ],
+    "vacancies": 48,
+    "salary_count": 13,
+    "gross_median": 124800.0,
+    "net_median": 99840.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "azure",
+      "sql"
+    ],
+    "vacancies": 48,
+    "salary_count": 8,
+    "gross_median": 118750.0,
+    "net_median": 95000.0
+  },
+  {
+    "stack_size": 3,
+    "stack": [
+      ".net",
+      "asp.net",
+      "c#"
+    ],
+    "vacancies": 47,
+    "salary_count": 11,
+    "gross_median": 135000.0,
+    "net_median": 108000.0
+  }
+]

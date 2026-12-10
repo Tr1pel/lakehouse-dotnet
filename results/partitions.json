@@ -1,0 +1,32 @@
+[
+  {
+    "partition": {
+      "published_month": 651
+    },
+    "spec_id": 1,
+    "record_count": 218,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 9381,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 13:55:55.992000",
+    "last_updated_snapshot_id": 9025890598350952198
+  },
+  {
+    "partition": {
+      "published_month": 650
+    },
+    "spec_id": 1,
+    "record_count": 2,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 3084,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 13:55:55.992000",
+    "last_updated_snapshot_id": 9025890598350952198
+  }
+]

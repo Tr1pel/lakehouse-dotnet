@@ -1,0 +1,137 @@
+[
+  {
+    "committed_at": "2026-12-10 13:55:58.846000",
+    "snapshot_id": 3595328191891450997,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-3595328191891450997-0-6b0ca12b-82f4-4ad4-9eb0-f95ac3c469de.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "42576"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "11297"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "11297"
+      ],
+      [
+        "total-files-size",
+        "42576"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-10 13:55:58.913000",
+    "snapshot_id": 5892337062127846955,
+    "parent_id": 3595328191891450997,
+    "operation": "delete",
+    "manifest_list": "file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-5892337062127846955-0-c67d1ada-3aa3-4fd6-a720-0bd91e7a5960.avro",
+    "summary": [
+      [
+        "removed-files-size",
+        "42576"
+      ],
+      [
+        "deleted-data-files",
+        "1"
+      ],
+      [
+        "deleted-records",
+        "11297"
+      ],
+      [
+        "total-data-files",
+        "0"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "0"
+      ],
+      [
+        "total-files-size",
+        "0"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-10 13:55:58.927000",
+    "snapshot_id": 78101391760232272,
+    "parent_id": 5892337062127846955,
+    "operation": "append",
+    "manifest_list": "file:///home/student/lakehouse-dotnet/lake/warehouse/vacancies/gold/metadata/snap-78101391760232272-0-8f622d8e-d05d-4bb4-bc21-42a22a20536e.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "42973"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "11297"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "11297"
+      ],
+      [
+        "total-files-size",
+        "42973"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]

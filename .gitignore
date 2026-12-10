@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+lake/
+iceberg.jar
+linkedin-source.zip
+it-vacancies.csv

@@ -1,0 +1,1179 @@
+skill_1,skill_2,vacancies
+.net,c#,145
+.net,sql,109
+.net,sql server,87
+.net,azure,86
+c#,sql,86
+.net,agile,82
+.net,angular,81
+.net,javascript,72
+agile,c#,68
+c#,sql server,66
+.net,rest,63
+azure,c#,62
+.net,mvc,58
+c#,javascript,56
+.net,asp.net,55
+angular,c#,54
+.net,html,51
+c#,rest,50
+azure,sql,49
+.net,git,48
+angular,sql,48
+asp.net,c#,47
+.net,css,45
+agile,sql server,45
+sql,sql server,45
+c#,mvc,44
+javascript,sql,43
+agile,angular,42
+.net,react,41
+.net,ci/cd,40
+agile,sql,40
+azure,sql server,40
+c#,html,40
+javascript,sql server,40
+c#,css,39
+c#,git,39
+angular,azure,38
+angular,sql server,38
+rest,sql,37
+.net,jquery,36
+angular,javascript,36
+asp.net,mvc,36
+css,html,36
+agile,javascript,35
+html,javascript,35
+.net,scrum,34
+agile,azure,34
+asp.net,sql,34
+azure,azure devops,34
+azure,javascript,34
+azure,rest,34
+c#,react,34
+mvc,sql,34
+.net,azure devops,33
+angular,rest,32
+html,sql,32
+javascript,mvc,32
+angular,react,31
+azure,ci/cd,31
+css,javascript,31
+javascript,rest,31
+.net,aws,30
+.net,entity framework,30
+.net,web api,30
+agile,rest,30
+agile,asp.net,29
+agile,scrum,29
+angular,mvc,29
+asp.net,javascript,29
+c#,ci/cd,29
+c#,jquery,29
+c#,scrum,29
+agile,mvc,27
+azure devops,c#,27
+c#,web api,27
+react,sql,27
+.net,microservices,26
+angular,html,26
+angular,jquery,26
+azure,html,26
+azure,mvc,26
+css,sql,26
+git,sql,26
+git,sql server,26
+html,sql server,26
+javascript,react,26
+mvc,sql server,26
+.net,unit testing,25
+agile,react,25
+azure,git,25
+html,mvc,25
+javascript,jquery,25
+jquery,sql,25
+agile,css,24
+angular,css,24
+asp.net,azure,24
+asp.net,html,24
+asp.net,sql server,24
+aws,c#,24
+azure devops,sql,24
+ci/cd,sql,24
+rest,sql server,24
+agile,git,23
+agile,html,23
+asp.net,css,23
+c#,entity framework,23
+css,sql server,23
+html,jquery,23
+mvc,web api,23
+.net,docker,22
+c#,unit testing,22
+css,jquery,22
+html,rest,22
+react,sql server,22
+scrum,sql,22
+agile,jquery,21
+angular,web api,21
+azure,entity framework,21
+css,mvc,21
+css,rest,21
+entity framework,sql,21
+react,rest,21
+.net,kubernetes,20
+agile,unit testing,20
+angular,asp.net,20
+angular,azure devops,20
+azure,css,20
+azure,react,20
+c#,microservices,20
+javascript,web api,20
+angular,unit testing,19
+azure,scrum,19
+c#,docker,19
+sql,web api,19
+.net,java,18
+agile,ci/cd,18
+agile,microservices,18
+agile,web api,18
+angular,scrum,18
+asp.net,web api,18
+azure devops,sql server,18
+jquery,mvc,18
+jquery,sql server,18
+mvc,rest,18
+scrum,sql server,18
+sql,unit testing,18
+.net,typescript,17
+angular,ci/cd,17
+asp.net,rest,17
+azure,jquery,17
+azure,microservices,17
+azure devops,ci/cd,17
+ci/cd,rest,17
+ci/cd,sql server,17
+entity framework,mvc,17
+git,mvc,17
+git,rest,17
+javascript,scrum,17
+.net,json,16
+.net,python,16
+.net,vue,16
+angular,entity framework,16
+asp.net,jquery,16
+asp.net,react,16
+aws,rest,16
+azure devops,html,16
+azure devops,javascript,16
+c#,kubernetes,16
+ci/cd,git,16
+css,react,16
+git,javascript,16
+javascript,unit testing,16
+jquery,react,16
+microservices,sql,16
+.net,wcf,15
+agile,azure devops,15
+angular,microservices,15
+asp.net,git,15
+azure,docker,15
+azure,kubernetes,15
+c#,java,15
+css,entity framework,15
+css,web api,15
+entity framework,html,15
+entity framework,sql server,15
+microservices,sql server,15
+mvc,react,15
+rest,scrum,15
+sql server,unit testing,15
+sql server,web api,15
+agile,aws,14
+angular,aws,14
+angular,git,14
+aws,azure,14
+aws,sql server,14
+azure,unit testing,14
+c#,vue,14
+c#,wcf,14
+ci/cd,html,14
+entity framework,javascript,14
+html,web api,14
+jquery,unit testing,14
+.net,blazor,13
+agile,entity framework,13
+agile,java,13
+azure,web api,13
+azure devops,git,13
+azure devops,jquery,13
+c#,json,13
+c#,python,13
+c#,typescript,13
+ci/cd,entity framework,13
+html,react,13
+jquery,rest,13
+jquery,web api,13
+rest,vue,13
+sql,wcf,13
+.net,xml,12
+angular,typescript,12
+aws,sql,12
+azure,typescript,12
+azure devops,entity framework,12
+azure devops,mvc,12
+azure devops,react,12
+azure devops,rest,12
+blazor,c#,12
+blazor,css,12
+ci/cd,css,12
+ci/cd,javascript,12
+ci/cd,jquery,12
+entity framework,rest,12
+git,html,12
+java,sql server,12
+json,rest,12
+microservices,react,12
+microservices,rest,12
+react,scrum,12
+react,unit testing,12
+sql,typescript,12
+.net,nosql,11
+.net,oracle database,11
+agile,blazor,11
+agile,docker,11
+angular,java,11
+angular,json,11
+angular,xml,11
+aws,ci/cd,11
+aws,javascript,11
+azure devops,css,11
+blazor,javascript,11
+ci/cd,react,11
+ci/cd,scrum,11
+docker,kubernetes,11
+docker,sql,11
+entity framework,web api,11
+javascript,microservices,11
+javascript,typescript,11
+javascript,vue,11
+json,sql,11
+microservices,scrum,11
+python,rest,11
+react,web api,11
+rest,typescript,11
+.net,node.js,10
+.net,terraform,10
+agile,json,10
+asp.net,azure devops,10
+asp.net,entity framework,10
+asp.net,scrum,10
+asp.net,unit testing,10
+blazor,sql server,10
+c#,nosql,10
+c#,xml,10
+ci/cd,docker,10
+ci/cd,microservices,10
+css,oracle database,10
+css,scrum,10
+docker,sql server,10
+entity framework,jquery,10
+git,react,10
+git,web api,10
+java,sql,10
+mvc,scrum,10
+mvc,unit testing,10
+mvc,wcf,10
+oracle database,sql,10
+python,sql,10
+rest,web api,10
+.net,jenkins,9
+.net,linux,9
+.net,postgresql,9
+.net,powershell,9
+agile,vue,9
+angular,blazor,9
+angular,oracle database,9
+asp.net,vue,9
+aws,git,9
+aws,react,9
+azure,java,9
+azure,python,9
+azure devops,docker,9
+c#,oracle database,9
+docker,git,9
+git,scrum,9
+java,jquery,9
+java,react,9
+nosql,rest,9
+react,vue,9
+rest,unit testing,9
+sql,xml,9
+.net,soap,8
+agile,wcf,8
+agile,xml,8
+angular,docker,8
+angular,kubernetes,8
+angular,vue,8
+asp.net,ci/cd,8
+aws,html,8
+aws,kubernetes,8
+aws,microservices,8
+azure,json,8
+azure,oracle database,8
+azure,powershell,8
+azure devops,scrum,8
+blazor,mvc,8
+blazor,sql,8
+c#,node.js,8
+c#,postgresql,8
+ci/cd,mvc,8
+ci/cd,web api,8
+css,git,8
+css,json,8
+css,unit testing,8
+docker,react,8
+entity framework,react,8
+git,jquery,8
+git,microservices,8
+git,unit testing,8
+html,json,8
+html,scrum,8
+html,unit testing,8
+html,wcf,8
+html,xml,8
+java,unit testing,8
+jquery,xml,8
+json,xml,8
+nosql,sql,8
+scrum,web api,8
+sql,vue,8
+unit testing,web api,8
+agile,node.js,7
+agile,typescript,7
+angular,python,7
+aws,docker,7
+aws,mvc,7
+aws,nosql,7
+azure,blazor,7
+azure,xml,7
+azure devops,python,7
+azure devops,typescript,7
+azure devops,unit testing,7
+blazor,jquery,7
+c#,c++,7
+c#,jenkins,7
+c#,linux,7
+c#,powershell,7
+c#,soap,7
+ci/cd,jenkins,7
+ci/cd,powershell,7
+ci/cd,python,7
+ci/cd,unit testing,7
+css,typescript,7
+docker,java,7
+docker,javascript,7
+docker,microservices,7
+docker,scrum,7
+entity framework,git,7
+entity framework,oracle database,7
+html,oracle database,7
+html,typescript,7
+java,scrum,7
+javascript,json,7
+javascript,oracle database,7
+jquery,oracle database,7
+jquery,scrum,7
+json,sql server,7
+kubernetes,rest,7
+linux,sql server,7
+microservices,unit testing,7
+mvc,node.js,7
+oracle database,sql server,7
+postgresql,rest,7
+python,sql server,7
+rest,soap,7
+rest,xml,7
+scrum,unit testing,7
+sql server,typescript,7
+sql server,wcf,7
+.net,c++,6
+.net,gcp,6
+.net,kafka,6
+.net,linq,6
+.net,mongodb,6
+agile,oracle database,6
+agile,soap,6
+angular,node.js,6
+angular,nosql,6
+angular,postgresql,6
+angular,soap,6
+angular,terraform,6
+angular,wcf,6
+asp.net,aws,6
+asp.net,blazor,6
+asp.net,microservices,6
+asp.net,node.js,6
+asp.net,wcf,6
+aws,entity framework,6
+aws,scrum,6
+aws,terraform,6
+azure,nosql,6
+azure,vue,6
+azure devops,kubernetes,6
+azure devops,microservices,6
+azure devops,powershell,6
+azure devops,web api,6
+blazor,html,6
+blazor,node.js,6
+blazor,react,6
+blazor,web api,6
+c#,terraform,6
+ci/cd,json,6
+ci/cd,kubernetes,6
+ci/cd,typescript,6
+ci/cd,xml,6
+css,java,6
+css,microservices,6
+css,node.js,6
+docker,rest,6
+docker,unit testing,6
+entity framework,scrum,6
+git,json,6
+git,python,6
+git,wcf,6
+html,microservices,6
+html,postgresql,6
+html,python,6
+java,rest,6
+javascript,node.js,6
+javascript,wcf,6
+javascript,xml,6
+jquery,microservices,6
+jquery,node.js,6
+jquery,postgresql,6
+jquery,wcf,6
+json,react,6
+kubernetes,sql,6
+kubernetes,sql server,6
+linq,sql server,6
+microservices,mvc,6
+microservices,web api,6
+mvc,oracle database,6
+mvc,vue,6
+nosql,react,6
+oracle database,web api,6
+postgresql,sql,6
+soap,sql,6
+sql server,terraform,6
+.net,redis,5
+agile,c++,5
+agile,kubernetes,5
+agile,nosql,5
+asp.net,java,5
+asp.net,json,5
+aws,azure devops,5
+aws,css,5
+aws,jenkins,5
+aws,python,5
+aws,typescript,5
+aws,unit testing,5
+aws,web api,5
+azure,gcp,5
+azure,node.js,5
+azure,postgresql,5
+azure,terraform,5
+azure devops,json,5
+azure devops,terraform,5
+azure devops,xml,5
+blazor,java,5
+blazor,oracle database,5
+c#,gcp,5
+c++,sql server,5
+ci/cd,nosql,5
+ci/cd,postgresql,5
+css,python,5
+css,vue,5
+css,xml,5
+entity framework,json,5
+entity framework,kubernetes,5
+entity framework,microservices,5
+entity framework,unit testing,5
+entity framework,xml,5
+git,java,5
+git,jenkins,5
+git,kubernetes,5
+git,powershell,5
+html,java,5
+html,kubernetes,5
+html,node.js,5
+html,vue,5
+java,javascript,5
+java,microservices,5
+java,mvc,5
+java,web api,5
+javascript,kubernetes,5
+javascript,python,5
+jquery,json,5
+json,mvc,5
+json,typescript,5
+json,vue,5
+kubernetes,terraform,5
+linq,sql,5
+microservices,terraform,5
+node.js,react,5
+node.js,sql server,5
+node.js,unit testing,5
+node.js,web api,5
+nosql,sql server,5
+oracle database,rest,5
+postgresql,xml,5
+powershell,python,5
+react,soap,5
+redis,sql server,5
+scrum,wcf,5
+sql server,xml,5
+.net,github actions,4
+.net,nunit,4
+.net,selenium,4
+.net,winforms,4
+.net,wpf,4
+.net,xunit,4
+agile,nunit,4
+agile,python,4
+agile,selenium,4
+agile,terraform,4
+angular,kafka,4
+asp.net,soap,4
+aws,gcp,4
+aws,java,4
+aws,jquery,4
+aws,linux,4
+aws,postgresql,4
+aws,redis,4
+aws,vue,4
+aws,wcf,4
+azure,linux,4
+azure,winforms,4
+azure devops,java,4
+azure devops,postgresql,4
+blazor,unit testing,4
+c#,linq,4
+c#,nunit,4
+c#,redis,4
+c#,selenium,4
+c#,winforms,4
+c#,wpf,4
+c#,xunit,4
+ci/cd,java,4
+ci/cd,linux,4
+ci/cd,oracle database,4
+css,kubernetes,4
+css,postgresql,4
+css,soap,4
+css,wcf,4
+docker,gcp,4
+docker,jquery,4
+docker,terraform,4
+entity framework,postgresql,4
+entity framework,python,4
+entity framework,typescript,4
+git,soap,4
+git,terraform,4
+git,vue,4
+git,xml,4
+github actions,sql server,4
+html,soap,4
+java,node.js,4
+javascript,nosql,4
+javascript,postgresql,4
+javascript,soap,4
+javascript,terraform,4
+jquery,python,4
+jquery,typescript,4
+json,postgresql,4
+json,powershell,4
+json,python,4
+json,scrum,4
+kafka,sql,4
+kubernetes,mongodb,4
+kubernetes,powershell,4
+kubernetes,react,4
+kubernetes,redis,4
+microservices,nosql,4
+microservices,python,4
+microservices,vue,4
+mongodb,sql,4
+mvc,xml,4
+oracle database,react,4
+postgresql,python,4
+postgresql,typescript,4
+powershell,sql,4
+python,typescript,4
+react,terraform,4
+react,typescript,4
+rest,terraform,4
+scrum,typescript,4
+scrum,vue,4
+sql server,vue,4
+typescript,unit testing,4
+typescript,xml,4
+unit testing,xml,4
+wcf,web api,4
+.net,grpc,3
+agile,grpc,3
+agile,jenkins,3
+agile,xunit,3
+angular,mongodb,3
+angular,powershell,3
+angular,wpf,3
+asp.net,kubernetes,3
+asp.net,nosql,3
+asp.net,oracle database,3
+asp.net,python,3
+asp.net,xml,3
+aws,kafka,3
+aws,mongodb,3
+aws,powershell,3
+azure,kafka,3
+azure,mongodb,3
+azure,nunit,3
+azure,wcf,3
+azure devops,blazor,3
+azure devops,gcp,3
+azure devops,node.js,3
+azure devops,oracle database,3
+blazor,entity framework,3
+blazor,microservices,3
+c#,github actions,3
+c#,kafka,3
+c#,mongodb,3
+ci/cd,gcp,3
+ci/cd,mongodb,3
+ci/cd,nunit,3
+ci/cd,soap,3
+ci/cd,terraform,3
+css,nosql,3
+css,powershell,3
+css,terraform,3
+docker,html,3
+docker,jenkins,3
+docker,linux,3
+docker,powershell,3
+docker,typescript,3
+entity framework,nunit,3
+entity framework,powershell,3
+entity framework,vue,3
+gcp,git,3
+gcp,javascript,3
+gcp,kubernetes,3
+gcp,rest,3
+gcp,typescript,3
+git,github actions,3
+git,linux,3
+github actions,html,3
+github actions,mvc,3
+html,mongodb,3
+html,nosql,3
+html,powershell,3
+html,terraform,3
+java,kubernetes,3
+java,linux,3
+javascript,nunit,3
+jenkins,kubernetes,3
+jenkins,linux,3
+jenkins,powershell,3
+jenkins,python,3
+jenkins,sql,3
+jenkins,sql server,3
+jenkins,terraform,3
+jquery,powershell,3
+jquery,soap,3
+json,oracle database,3
+json,web api,3
+kafka,kubernetes,3
+kubernetes,linux,3
+kubernetes,microservices,3
+kubernetes,mvc,3
+kubernetes,python,3
+kubernetes,scrum,3
+kubernetes,typescript,3
+kubernetes,unit testing,3
+linux,python,3
+linux,redis,3
+linux,sql,3
+mongodb,nosql,3
+mongodb,rest,3
+mongodb,sql server,3
+mvc,soap,3
+mvc,typescript,3
+node.js,sql,3
+node.js,typescript,3
+nunit,sql,3
+nunit,sql server,3
+nunit,unit testing,3
+nunit,xunit,3
+oracle database,postgresql,3
+oracle database,powershell,3
+oracle database,python,3
+oracle database,scrum,3
+oracle database,typescript,3
+oracle database,xml,3
+postgresql,powershell,3
+postgresql,sql server,3
+powershell,rest,3
+powershell,terraform,3
+powershell,typescript,3
+powershell,xml,3
+python,terraform,3
+python,xml,3
+react,xml,3
+rest,wcf,3
+selenium,sql server,3
+soap,web api,3
+soap,xml,3
+sql,winforms,3
+sql,wpf,3
+sql,xunit,3
+sql server,winforms,3
+unit testing,xunit,3
+wcf,wpf,3
+.net,graphql,2
+agile,linux,2
+agile,postgresql,2
+angular,jenkins,2
+angular,linq,2
+angular,nunit,2
+angular,xunit,2
+asp.net,docker,2
+asp.net,jenkins,2
+asp.net,linq,2
+asp.net,typescript,2
+aws,github actions,2
+aws,grpc,2
+aws,json,2
+aws,node.js,2
+aws,nunit,2
+aws,soap,2
+aws,wpf,2
+aws,xml,2
+azure,graphql,2
+azure,jenkins,2
+azure,redis,2
+azure,soap,2
+azure,xunit,2
+azure devops,jenkins,2
+azure devops,nunit,2
+azure devops,vue,2
+azure devops,wcf,2
+blazor,scrum,2
+c#,grpc,2
+c#,mysql,2
+c++,ci/cd,2
+c++,linux,2
+c++,python,2
+c++,sql,2
+ci/cd,github actions,2
+ci/cd,vue,2
+ci/cd,wcf,2
+ci/cd,winforms,2
+ci/cd,xunit,2
+css,docker,2
+css,github actions,2
+css,jenkins,2
+css,mongodb,2
+css,xunit,2
+docker,entity framework,2
+docker,json,2
+docker,mvc,2
+docker,node.js,2
+docker,postgresql,2
+docker,python,2
+docker,vue,2
+docker,web api,2
+entity framework,linq,2
+entity framework,mongodb,2
+entity framework,redis,2
+entity framework,soap,2
+entity framework,wcf,2
+entity framework,xunit,2
+gcp,jenkins,2
+gcp,mvc,2
+gcp,powershell,2
+gcp,terraform,2
+git,node.js,2
+git,nosql,2
+git,postgresql,2
+git,selenium,2
+git,typescript,2
+graphql,html,2
+graphql,node.js,2
+graphql,typescript,2
+grpc,javascript,2
+grpc,mvc,2
+grpc,rest,2
+grpc,sql server,2
+grpc,wcf,2
+html,nunit,2
+html,winforms,2
+html,wpf,2
+html,xunit,2
+java,oracle database,2
+java,postgresql,2
+javascript,jenkins,2
+javascript,linux,2
+javascript,mysql,2
+javascript,xunit,2
+jquery,kubernetes,2
+jquery,nosql,2
+jquery,nunit,2
+jquery,vue,2
+jquery,xunit,2
+json,microservices,2
+json,nosql,2
+json,soap,2
+json,terraform,2
+json,unit testing,2
+kafka,mongodb,2
+kubernetes,node.js,2
+kubernetes,vue,2
+kubernetes,web api,2
+linq,mvc,2
+linq,rest,2
+linux,mvc,2
+linux,postgresql,2
+linux,react,2
+linux,rest,2
+linux,wcf,2
+microservices,nunit,2
+microservices,oracle database,2
+microservices,postgresql,2
+microservices,soap,2
+microservices,typescript,2
+microservices,xunit,2
+mongodb,react,2
+mongodb,redis,2
+mvc,winforms,2
+mvc,wpf,2
+node.js,oracle database,2
+node.js,rest,2
+nosql,unit testing,2
+nosql,web api,2
+nosql,xml,2
+nunit,react,2
+nunit,rest,2
+nunit,scrum,2
+oracle database,unit testing,2
+postgresql,react,2
+postgresql,soap,2
+postgresql,unit testing,2
+react,wcf,2
+react,winforms,2
+redis,sql,2
+rest,selenium,2
+rest,xunit,2
+scrum,selenium,2
+scrum,soap,2
+scrum,wpf,2
+selenium,sql,2
+soap,sql server,2
+sql,terraform,2
+sql server,xunit,2
+terraform,typescript,2
+terraform,unit testing,2
+typescript,web api,2
+unit testing,wcf,2
+vue,web api,2
+wcf,xml,2
+web api,xml,2
+.net,maui,1
+.net,mysql,1
+.net,rabbitmq,1
+.net,xamarin,1
+agile,gcp,1
+agile,kafka,1
+agile,mysql,1
+agile,powershell,1
+agile,redis,1
+agile,winforms,1
+agile,wpf,1
+angular,c++,1
+angular,graphql,1
+angular,grpc,1
+angular,redis,1
+angular,selenium,1
+angular,winforms,1
+asp.net,linux,1
+asp.net,mongodb,1
+asp.net,powershell,1
+asp.net,terraform,1
+asp.net,winforms,1
+asp.net,xunit,1
+aws,blazor,1
+aws,graphql,1
+aws,linq,1
+aws,rabbitmq,1
+aws,selenium,1
+aws,winforms,1
+aws,xunit,1
+azure,github actions,1
+azure,grpc,1
+azure,selenium,1
+azure,wpf,1
+azure devops,github actions,1
+azure devops,graphql,1
+azure devops,nosql,1
+azure devops,selenium,1
+azure devops,winforms,1
+azure devops,wpf,1
+azure devops,xunit,1
+blazor,ci/cd,1
+blazor,git,1
+blazor,grpc,1
+blazor,rest,1
+blazor,terraform,1
+blazor,typescript,1
+blazor,winforms,1
+blazor,wpf,1
+c#,graphql,1
+c++,git,1
+c++,java,1
+c++,jenkins,1
+c++,mvc,1
+c++,react,1
+ci/cd,graphql,1
+ci/cd,kafka,1
+ci/cd,node.js,1
+ci/cd,rabbitmq,1
+ci/cd,redis,1
+css,grpc,1
+css,linq,1
+css,nunit,1
+css,winforms,1
+css,wpf,1
+docker,github actions,1
+docker,graphql,1
+docker,kafka,1
+docker,nosql,1
+docker,redis,1
+docker,soap,1
+docker,xml,1
+entity framework,java,1
+entity framework,jenkins,1
+entity framework,kafka,1
+entity framework,node.js,1
+entity framework,nosql,1
+entity framework,selenium,1
+entity framework,winforms,1
+gcp,github actions,1
+gcp,graphql,1
+gcp,grpc,1
+gcp,html,1
+gcp,java,1
+gcp,node.js,1
+gcp,postgresql,1
+gcp,scrum,1
+gcp,sql,1
+gcp,sql server,1
+gcp,wcf,1
+gcp,web api,1
+git,graphql,1
+git,grpc,1
+git,nunit,1
+git,oracle database,1
+git,winforms,1
+git,wpf,1
+git,xunit,1
+github actions,graphql,1
+github actions,javascript,1
+github actions,jenkins,1
+github actions,kubernetes,1
+github actions,linux,1
+github actions,mongodb,1
+github actions,node.js,1
+github actions,postgresql,1
+github actions,powershell,1
+github actions,python,1
+github actions,rabbitmq,1
+github actions,redis,1
+github actions,rest,1
+github actions,terraform,1
+github actions,typescript,1
+github actions,web api,1
+graphql,javascript,1
+graphql,kafka,1
+graphql,kubernetes,1
+graphql,mongodb,1
+graphql,mvc,1
+graphql,postgresql,1
+graphql,rest,1
+graphql,sql server,1
+graphql,web api,1
+grpc,html,1
+grpc,java,1
+grpc,linux,1
+grpc,microservices,1
+grpc,react,1
+grpc,redis,1
+grpc,scrum,1
+grpc,sql,1
+grpc,terraform,1
+grpc,typescript,1
+html,jenkins,1
+html,kafka,1
+html,linq,1
+html,linux,1
+html,mysql,1
+java,json,1
+java,nosql,1
+java,python,1
+java,redis,1
+java,terraform,1
+java,wcf,1
+java,xml,1
+javascript,linq,1
+javascript,mongodb,1
+javascript,powershell,1
+javascript,selenium,1
+javascript,winforms,1
+javascript,wpf,1
+jenkins,jquery,1
+jenkins,microservices,1
+jenkins,mongodb,1
+jenkins,mvc,1
+jenkins,nunit,1
+jenkins,postgresql,1
+jenkins,rabbitmq,1
+jenkins,redis,1
+jenkins,rest,1
+jenkins,soap,1
+jenkins,unit testing,1
+jenkins,wcf,1
+jenkins,web api,1
+jenkins,xml,1
+jenkins,xunit,1
+jquery,linq,1
+jquery,mongodb,1
+jquery,winforms,1
+json,kubernetes,1
+json,linq,1
+json,wcf,1
+kafka,linq,1
+kafka,microservices,1
+kafka,mvc,1
+kafka,node.js,1
+kafka,nosql,1
+kafka,python,1
+kafka,redis,1
+kafka,rest,1
+kafka,scrum,1
+kafka,sql server,1
+kafka,terraform,1
+kafka,typescript,1
+kubernetes,linq,1
+kubernetes,nosql,1
+kubernetes,oracle database,1
+kubernetes,postgresql,1
+kubernetes,rabbitmq,1
+kubernetes,soap,1
+kubernetes,xml,1
+linq,mongodb,1
+linq,nosql,1
+linq,redis,1
+linq,web api,1
+linux,mongodb,1
+linux,powershell,1
+linux,rabbitmq,1
+linux,soap,1
+linux,terraform,1
+maui,rest,1
+maui,wpf,1
+maui,xamarin,1
+microservices,node.js,1
+microservices,redis,1
+microservices,xml,1
+mongodb,node.js,1
+mongodb,oracle database,1
+mongodb,powershell,1
+mongodb,python,1
+mongodb,rabbitmq,1
+mongodb,terraform,1
+mongodb,typescript,1
+mvc,nosql,1
+mvc,nunit,1
+mvc,postgresql,1
+mvc,python,1
+mvc,redis,1
+mvc,terraform,1
+mvc,xunit,1
+mysql,react,1
+mysql,scrum,1
+mysql,sql server,1
+node.js,postgresql,1
+node.js,vue,1
+nosql,postgresql,1
+nosql,redis,1
+nosql,scrum,1
+nosql,soap,1
+nosql,terraform,1
+nosql,typescript,1
+nunit,postgresql,1
+nunit,selenium,1
+nunit,soap,1
+nunit,typescript,1
+nunit,wcf,1
+nunit,web api,1
+nunit,winforms,1
+nunit,xml,1
+postgresql,redis,1
+postgresql,web api,1
+postgresql,xunit,1
+powershell,rabbitmq,1
+powershell,redis,1
+powershell,sql server,1
+python,rabbitmq,1
+python,react,1
+python,redis,1
+python,scrum,1
+python,soap,1
+python,vue,1
+python,web api,1
+rabbitmq,redis,1
+rabbitmq,sql server,1
+rabbitmq,terraform,1
+react,xunit,1
+redis,rest,1
+redis,terraform,1
+redis,wcf,1
+redis,web api,1
+rest,winforms,1
+rest,wpf,1
+rest,xamarin,1
+scrum,terraform,1
+scrum,winforms,1
+scrum,xunit,1
+selenium,typescript,1
+selenium,unit testing,1
+selenium,xunit,1
+soap,typescript,1
+soap,unit testing,1
+soap,vue,1
+soap,wcf,1
+soap,xunit,1
+sql server,wpf,1
+terraform,vue,1
+terraform,web api,1
+typescript,vue,1
+typescript,wcf,1
+typescript,xunit,1
+unit testing,vue,1
+unit testing,winforms,1
+vue,winforms,1
+vue,xml,1
+wcf,winforms,1
+wcf,xunit,1
+web api,winforms,1
+web api,xunit,1
+wpf,xamarin,1
+wpf,xml,1
+xml,xunit,1
